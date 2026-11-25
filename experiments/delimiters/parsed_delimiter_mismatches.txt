@@ -1,0 +1,2911 @@
+DELIMITER MISMATCH PARSING REPORT
+Positions are zero-based; intervals use [start, end).
+Input file: delimiter_mismatch_cases.txt
+Cases traced: 20
+Parameters: C=3.0, W=2
+Matching rule: closest exact occurrence to the theoretical position,
+with no distance limit.
+
+========================================================================================
+MISMATCH CASE 15309
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 0 1 0 0 0 0 1 0 0 1 0 0 1 1 0 1 0 1 0 0 1 1 1 0 0 0 0 0 0 0 0 0 1 1 0 1 0 1 1 0 1 0 1 0 1 0 1 1 0 1 0 1 1 1 1 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 60)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 1 1 1 1 1 1 1 1 0 1 0 1 0 0 1 1 1 0 1 1 0 0 0 1 0 1 0 0 1 1 1 0 1 1 0 0 0 0 0 0 0 0 1 1 0 0 1 1 0 0 0 0 1 0 1 0 0 1
+  status          . . . . . . . . . D . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . .
+  Y indices represented here: [60, 117)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 0 1 0 0 1 1 1 1 0 1 0 1 0 0 0 0 1 1 1 0 0 0 1 1 0 1 1 1 1 0 1 1 1 1 0 0 0 1 0 1 1 0 1 0 0 0 0 1 0 0 0 0 0 1 1 0 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [117, 176)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 0 0 0 1 1 0 1 0 0 1 0 0 1 0 1 1 1 1 0 1 0 1 1 1 0 1 0 1 0 1 0 0 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0 0 0 0 1 1 0 1 1 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [176, 236)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 0 0 1 0 0 0 1 0 1 1 0 1 1 0 1 1 1 1 1 1 1 0 0 0 1 0 0 1 1 1 0 1 1 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 1 1 0 0 0
+  status          . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [236, 295)
+
+FAILED delimiter attempt 1: path=root, local attempt=1, X local start=138, delimiter=1100011011110111100010110
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=2 (local attempt 2)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 1000010000011001000001101
+X delimiter local interval: [163, 188)
+X delimiter global interval: [163, 188)
+Theoretical Y local start: 160
+All exact Y local starts: [159]
+Chosen Y local interval: [159, 184)
+Chosen Y global interval: [159, 184)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1010000100100110101001110000000001101011010101011010111100010011111111010100111011000101001110110000000011001100001010010010011110101000011100011011110111100010110  |  {1000010000011001000001101}  |  0010010111101011101010100111111111110111000011011000000100010110110111111100010011101101000000010100010000011000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  101000010010011010100111000000000110101101010101101011110001001111111010100111011000010011101100000001100110000101001001001111010100001110001101111011110001010  |  {1000010000011001000001101}  |  001001011110101110101010011111111111011100001101100000010010110110111111100010011101101000000010100010000011000
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   163/159
+X-right/Y-right lengths: 112/111
+FAILED delimiter attempt 3: path=rootL, local attempt=1, X local start=70, delimiter=01010011101100010100111
+FAILED delimiter attempt 4: path=rootL, local attempt=2, X local start=93, delimiter=01100000000110011000010
+FAILED delimiter attempt 5: path=rootL, local attempt=3, X local start=47, delimiter=11010111100010011111111
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=6 (local attempt 4)
+Current X global interval: [0, 163)
+Current Y global interval: [0, 159)
+Current lengths: |X|=163, |Y|=159, deletions=4
+Delimiter length: 23
+Delimiter: 10010010011110101000011
+X delimiter local interval: [116, 139)
+X delimiter global interval: [116, 139)
+Theoretical Y local start: 114
+All exact Y local starts: [113]
+Chosen Y local interval: [113, 136)
+Chosen Y global interval: [113, 136)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  10100001001001101010011100000000011010110101010110101111000100111111110101001110110001010011101100000000110011000010  |  {10010010011110101000011}  |  100011011110111100010110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  10100001001001101010011100000000011010110101010110101111000100111111101010011101100001001110110000000110011000010  |  {10010010011110101000011}  |  10001101111011110001010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   116/113
+X-right/Y-right lengths: 24/23
+STOP rootR: |X|=112, |Y|=111, deletions=1 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=7 (local attempt 1)
+Current X global interval: [0, 116)
+Current Y global interval: [0, 113)
+Current lengths: |X|=116, |Y|=113, deletions=3
+Delimiter length: 21
+Delimiter: 101011110001001111111
+X delimiter local interval: [48, 69)
+X delimiter global interval: [48, 69)
+Theoretical Y local start: 46
+All exact Y local starts: [48]
+Chosen Y local interval: [48, 69)
+Chosen Y global interval: [48, 69)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101000010010011010100111000000000110101101010101  |  {101011110001001111111}  |  10101001110110001010011101100000000110011000010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  101000010010011010100111000000000110101101010101  |  {101011110001001111111}  |  01010011101100001001110110000000110011000010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   48/48
+X-right/Y-right lengths: 47/44
+STOP rootLR: |X|=24, |Y|=23, deletions=1 <= W=2.
+STOP rootLLL: |X|=48, |Y|=48, deletions=0 <= W=2.
+FAILED delimiter attempt 8: path=rootLLR, local attempt=1, X local start=15, delimiter=01010011101100000
+FAILED delimiter attempt 9: path=rootLLR, local attempt=2, X local start=0, delimiter=10101001110110001
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLLR, depth=3, delimiter attempt=10 (local attempt 3)
+Current X global interval: [69, 116)
+Current Y global interval: [69, 113)
+Current lengths: |X|=47, |Y|=44, deletions=3
+Delimiter length: 17
+Delimiter: 00000110011000010
+X delimiter local interval: [30, 47)
+X delimiter global interval: [99, 116)
+Theoretical Y local start: 27
+All exact Y local starts: [27]
+Chosen Y local interval: [27, 44)
+Chosen Y global interval: [96, 113)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101010011101100010100111011000  |  {00000110011000010}  |  (empty)
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  010100111011000010011101100  |  {00000110011000010}  |  (empty)
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   30/27
+X-right/Y-right lengths: 0/0
+FAILED delimiter attempt 11: path=rootLLRL, local attempt=1, X local start=8, delimiter=110110001010011
+FAILED delimiter attempt 12: path=rootLLRL, local attempt=2, X local start=0, delimiter=101010011101100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 5
+Path=rootLLRL, depth=4, delimiter attempt=13 (local attempt 3)
+Current X global interval: [69, 99)
+Current Y global interval: [69, 96)
+Current lengths: |X|=30, |Y|=27, deletions=3
+Delimiter length: 15
+Delimiter: 010100111011000
+X delimiter local interval: [15, 30)
+X delimiter global interval: [84, 99)
+Theoretical Y local start: 12
+All exact Y local starts: [0]
+Chosen Y local interval: [0, 15)
+Chosen Y global interval: [69, 84)
+Displacement from theoretical position: -12
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101010011101100  |  {010100111011000}  |  (empty)
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  (empty)  |  {010100111011000}  |  010011101100
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   15/0
+X-right/Y-right lengths: 0/12
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 010100111011000
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 23105
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 1 0 0 1 0 1 0 0 1 1 1 1 0 0 1 0 1 1 1 1 0 1 1 0 1 0 1 0 0 0 1 1 1 0 0 0 1 1 0 1 1 1 0 0 0 1 0 0 0 0 1 1 0 0 1 0 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . .
+  Y indices represented here: [0, 59)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 1 1 0 1 1 0 1 0 0 1 1 1 0 1 0 0 0 1 1 1 0 0 0 1 1 1 0 1 0 0 0 1 1 1 0 0 1 0 1 0 0 0 1 0 0 1 1 0 0 0 1 1 0 0 0 0 1 0 0
+  status          . . . . . . . D . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . .
+  Y indices represented here: [59, 116)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 1 1 1 1 1 0 0 0 1 0 1 0 0 0 0 1 0 0 1 1 0 0 1 1 1 1 1 0 1 0 1 1 1 1 0 1 1 0 0 1 0 1 1 0 1 1 1 0 0 0 0 0 0 0 0 1 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [116, 176)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 1 0 0 1 0 1 1 0 1 0 0 0 0 0 1 0 1 0 0 1 1 1 1 0 0 0 1 1 0 1 1 1 1 1 1 0 0 0 0 0 0 1 1 0 0 1 1 1 0 0 1 1 1 0 0 0 1 1 1
+  status          . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [176, 235)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 0 1 1 0 1 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 1 0 0 1 1 1 1 0 1 1 1 0 0 0 1 0 1 0 0 0 1 1 0 0 0 1 0 1 1 1 0 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [235, 295)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 0110011111010111101100101
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [134]
+Chosen Y local interval: [134, 159)
+Chosen Y global interval: [134, 159)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  110010100111100101111011010100011100011011100010000110010000011011010011101000111000111010001110010100010011000110000100011111000101000010  |  {0110011111010111101100101}  |  10111000000001001010010110100000101001111000110111111000000110011100111000111001101000010000001100000011001111011100010100011000101110110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11001010011110010111101101010001110001101110010000110010000011011000111010001110011101000111001010010011000110000100011111000101000010  |  {0110011111010111101100101}  |  1011100000000100101001011100000101001111000110111111000000110011100111000111001101000010000001100000011001111011100010100011000101110110
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/134
+X-right/Y-right lengths: 137/136
+FAILED delimiter attempt 2: path=rootL, local attempt=1, X local start=58, delimiter=0001101101001110100011
+FAILED delimiter attempt 3: path=rootL, local attempt=2, X local start=80, delimiter=1000111010001110010100
+FAILED delimiter attempt 4: path=rootL, local attempt=3, X local start=36, delimiter=0110111000100001100100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=5 (local attempt 4)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 134)
+Current lengths: |X|=138, |Y|=134, deletions=4
+Delimiter length: 22
+Delimiter: 0100110001100001000111
+X delimiter local interval: [102, 124)
+X delimiter global interval: [102, 124)
+Theoretical Y local start: 100
+All exact Y local starts: [98]
+Chosen Y local interval: [98, 120)
+Chosen Y global interval: [98, 120)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  110010100111100101111011010100011100011011100010000110010000011011010011101000111000111010001110010100  |  {0100110001100001000111}  |  11000101000010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11001010011110010111101101010001110001101110010000110010000011011000111010001110011101000111001010  |  {0100110001100001000111}  |  11000101000010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   102/98
+X-right/Y-right lengths: 14/14
+STOP rootR: |X|=137, |Y|=136, deletions=1 <= W=2.
+FAILED delimiter attempt 6: path=rootLL, local attempt=1, X local start=41, delimiter=110001000011001000001
+FAILED delimiter attempt 7: path=rootLL, local attempt=2, X local start=62, delimiter=101101001110100011100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=8 (local attempt 3)
+Current X global interval: [0, 102)
+Current Y global interval: [0, 98)
+Current lengths: |X|=102, |Y|=98, deletions=4
+Delimiter length: 21
+Delimiter: 101101010001110001101
+X delimiter local interval: [20, 41)
+X delimiter global interval: [20, 41)
+Theoretical Y local start: 18
+All exact Y local starts: [20]
+Chosen Y local interval: [20, 41)
+Chosen Y global interval: [20, 41)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  11001010011110010111  |  {101101010001110001101}  |  1100010000110010000011011010011101000111000111010001110010100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11001010011110010111  |  {101101010001110001101}  |  110010000110010000011011000111010001110011101000111001010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   20/20
+X-right/Y-right lengths: 61/57
+STOP rootLR: |X|=14, |Y|=14, deletions=0 <= W=2.
+STOP rootLLL: |X|=20, |Y|=20, deletions=0 <= W=2.
+FAILED delimiter attempt 9: path=rootLLR, local attempt=1, X local start=21, delimiter=101101001110100011
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLLR, depth=3, delimiter attempt=10 (local attempt 2)
+Current X global interval: [41, 102)
+Current Y global interval: [41, 98)
+Current lengths: |X|=61, |Y|=57, deletions=4
+Delimiter length: 18
+Delimiter: 100011101000111001
+X delimiter local interval: [39, 57)
+X delimiter global interval: [80, 98)
+Theoretical Y local start: 37
+All exact Y local starts: [23]
+Chosen Y local interval: [23, 41)
+Chosen Y global interval: [64, 82)
+Displacement from theoretical position: -14
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  110001000011001000001101101001110100011  |  {100011101000111001}  |  0100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11001000011001000001101  |  {100011101000111001}  |  1101000111001010
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   39/23
+X-right/Y-right lengths: 4/16
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 100011101000111001
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 28749
+========================================================================================
+Initial X length: 300
+Initial Y length: 293
+Total deletions: 7
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 1 1 1 1 1 1 1 0 0 1 0 1 1 1 0 0 1 0 1 0 0 0 1 0 0 0 1 1 0 0 1 1 1 0 1 1 0 1 0 0 0 1 1 0 1 1 0 0 0 1 0 1 1 0 1 1 1 0 0
+  status          . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . D . . . . .
+  Y indices represented here: [0, 57)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      1 0 1 1 0 1 1 0 0 0 0 0 1 1 0 0 0 1 0 0 1 1 0 1 1 0 1 0 1 0 0 0 1 0 1 0 0 1 1 0 1 0 0 1 0 1 1 0 1 0 1 0 1 1 1 1 1 1 1 0
+  status          . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [57, 116)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 0 0 0 1 1 0 0 1 1 0 0 0 1 0 0 1 1 1 0 0 0 1 1 0 1 0 0 1 1 0 1 1 1 1 1 0 1 1 1 1 1 0 0 1 1 1 0 0 1 0 0 0 1 0 0 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . .
+  Y indices represented here: [116, 174)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 0 1 0 0 0 1 0 0 0 0 1 1 1 0 0 0 0 0 0 1 0 1 1 0 1 1 1 0 0 1 0 0 0 1 0 0
+  status          . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [174, 233)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 1 1 0 0 1 1 1 0 1 1 1 0 1 1 0 1 1 1 1 0 1 0 1 0 0 0 1 0 1 0 1 0 1 0 0 1 1 0 0 1 1 1 1 1 1 0 0 1 1 1 0 0 0 1 1 1 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [233, 293)
+
+FAILED delimiter attempt 1: path=root, local attempt=1, X local start=138, delimiter=1000110100110111110111110
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=2 (local attempt 2)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 293)
+Current lengths: |X|=300, |Y|=293, deletions=7
+Delimiter length: 25
+Delimiter: 0111001000100111001110111
+X delimiter local interval: [163, 188)
+X delimiter global interval: [163, 188)
+Theoretical Y local start: 159
+All exact Y local starts: [220]
+Chosen Y local interval: [220, 245)
+Chosen Y global interval: [220, 245)
+Displacement from theoretical position: +61
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1111111100101110010100010001100111011010001101100010110111001011011000001100010011011010100010100110100101101010111111101000110011000100111000110100110111110111110  |  {0111001000100111001110111}  |  1111101111111111010001000011100000010110111001000100111001110111011011110101000101010100110011111100111000111000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1111111100101110101000100011001110110100011010001011111001011011000011000100110110101000101001101001011010101111111010001100110001001110001110011011111011111011100100010011100111111111110111111111101000100001110000001011  |  {0111001000100111001110111}  |  011011110101000101010100110011111100111000111000
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   163/220
+X-right/Y-right lengths: 112/48
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 0111001000100111001110111
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 58577
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 1 0 1 0 1 0 1 1 0 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 1 1 1 0 1 0 1 1 1 0 1 0 0 0 1 0 1 0 1 1 1 1 1 1 0 0 1 1 0 0 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . D . . . . . . .
+  Y indices represented here: [0, 58)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      1 1 1 0 1 1 0 1 1 0 0 0 1 1 1 0 0 0 1 0 1 0 0 1 0 1 1 0 0 0 0 1 0 1 0 0 0 1 1 0 1 0 0 0 1 0 1 0 1 1 0 1 1 1 1 0 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [58, 118)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 1 1 0 0 1 0 0 0 0 0 0 1 1 1 1 1 0 0 0 0 0 1 1 0 1 0 0 1 1 1 1 1 0 1 1 1 1 1 0 1 0 1 0 1 0 1 0 1 0 1 0 0 0 1 0 0 1 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . D . . . . . .
+  Y indices represented here: [118, 176)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 1 1 1 1 0 1 1 0 0 0 1 1 0 0 0 1 0 1 1 0 1 1 0 1 0 1 0 0 0 1 0 1 1 1 1 1 0 1 0 1 0 0 1 0 1 1 1 0 1 0 1 0 0 1 0 0 1 0
+  status          . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [176, 235)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 0 1 0 0 1 0 0 0 0 1 0 1 0 1 0 1 0 0 1 1 0 1 1 1 1 0 1 0 0 0 0 1 1 1 0 0 1 1 1 0 1 1 1 1 1 0 1 1 0 1 1 0 0 0 1 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [235, 295)
+
+FAILED delimiter attempt 1: path=root, local attempt=1, X local start=138, delimiter=0000110100111110111110101
+FAILED delimiter attempt 2: path=root, local attempt=2, X local start=163, delimiter=0101010100010010010111101
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=3 (local attempt 3)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 1100001111001000000111110
+X delimiter local interval: [113, 138)
+X delimiter global interval: [113, 138)
+Theoretical Y local start: 110
+All exact Y local starts: [111]
+Chosen Y local interval: [111, 136)
+Chosen Y global interval: [111, 136)
+Displacement from theoretical position: +1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  01010101101101110001101001011101011101000101011111100110011111101101100011100010100101100001010001101000101011011  |  {1100001111001000000111110}  |  000011010011111011111010101010101000100100101111011000110001011011010100010111110101001011101010010010101001000010101010011011110100001110011101111101101100011110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  010101011011011100011010010111010111100010101111110110011111101101100011100010100101100001010001101000101011011  |  {1100001111001000000111110}  |  000011010011111011111101010101010010010010111011000110001011011010100010111110101001011101010010010101001000010101010011011110100001110011101111101101100011110
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   113/111
+X-right/Y-right lengths: 162/159
+STOP rootL: |X|=113, |Y|=111, deletions=2 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootR, depth=1, delimiter attempt=4 (local attempt 1)
+Current X global interval: [138, 300)
+Current Y global interval: [136, 295)
+Current lengths: |X|=162, |Y|=159, deletions=3
+Delimiter length: 23
+Delimiter: 00010111110101001011101
+X delimiter local interval: [70, 93)
+X delimiter global interval: [208, 231)
+Theoretical Y local start: 68
+All exact Y local starts: [67]
+Chosen Y local interval: [67, 90)
+Chosen Y global interval: [203, 226)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0000110100111110111110101010101010001001001011110110001100010110110101  |  {00010111110101001011101}  |  010010010101001000010101010011011110100001110011101111101101100011110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0000110100111110111111010101010100100100101110110001100010110110101  |  {00010111110101001011101}  |  010010010101001000010101010011011110100001110011101111101101100011110
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   70/67
+X-right/Y-right lengths: 69/69
+FAILED delimiter attempt 5: path=rootRL, local attempt=1, X local start=26, delimiter=1010101000100100101
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootRL, depth=2, delimiter attempt=6 (local attempt 2)
+Current X global interval: [138, 208)
+Current Y global interval: [136, 203)
+Current lengths: |X|=70, |Y|=67, deletions=3
+Delimiter length: 19
+Delimiter: 1110110001100010110
+X delimiter local interval: [45, 64)
+X delimiter global interval: [183, 202)
+Theoretical Y local start: 43
+All exact Y local starts: [42]
+Chosen Y local interval: [42, 61)
+Chosen Y global interval: [178, 197)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000011010011111011111010101010101000100100101  |  {1110110001100010110}  |  110101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  000011010011111011111101010101010010010010  |  {1110110001100010110}  |  110101
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   45/42
+X-right/Y-right lengths: 6/6
+STOP rootRR: |X|=69, |Y|=69, deletions=0 <= W=2.
+FAILED delimiter attempt 7: path=rootRLL, local attempt=1, X local start=14, delimiter=10111110101010101
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootRLL, depth=3, delimiter attempt=8 (local attempt 2)
+Current X global interval: [138, 183)
+Current Y global interval: [136, 178)
+Current lengths: |X|=45, |Y|=42, deletions=3
+Delimiter length: 17
+Delimiter: 00001101001111101
+X delimiter local interval: [0, 17)
+X delimiter global interval: [138, 155)
+Theoretical Y local start: 0
+All exact Y local starts: [0]
+Chosen Y local interval: [0, 17)
+Chosen Y global interval: [136, 153)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  (empty)  |  {00001101001111101}  |  1111010101010101000100100101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  (empty)  |  {00001101001111101}  |  1111101010101010010010010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   0/0
+X-right/Y-right lengths: 28/25
+STOP rootRLR: |X|=6, |Y|=6, deletions=0 <= W=2.
+STOP rootRLLL: |X|=0, |Y|=0, deletions=0 <= W=2.
+FAILED delimiter attempt 9: path=rootRLLR, local attempt=1, X local start=7, delimiter=101010101000100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 5
+Path=rootRLLR, depth=4, delimiter attempt=10 (local attempt 2)
+Current X global interval: [155, 183)
+Current Y global interval: [153, 178)
+Current lengths: |X|=28, |Y|=25, deletions=3
+Delimiter length: 15
+Delimiter: 111101010101010
+X delimiter local interval: [0, 15)
+X delimiter global interval: [155, 170)
+Theoretical Y local start: 0
+All exact Y local starts: [1]
+Chosen Y local interval: [1, 16)
+Chosen Y global interval: [154, 169)
+Displacement from theoretical position: +1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  (empty)  |  {111101010101010}  |  1000100100101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1  |  {111101010101010}  |  010010010
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   0/1
+X-right/Y-right lengths: 13/9
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 111101010101010
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 87644
+========================================================================================
+Initial X length: 300
+Initial Y length: 293
+Total deletions: 7
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 1 0 0 1 0 0 0 1 0 1 1 0 1 1 1 1 1 0 0 1 0 1 0 0 1 0 1 1 0 0 0 1 1 1 0 0 1 1 1 0 0 1 1 1 0 0 0 0 1 0 1 1 0 1 1 0 0 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . D . . . . . . . . . . . . D . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 57)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 1 1 0 0 0 0 0 1 0 0 1 0 0 1 0 1 0 1 1 1 1 0 0 1 1 1 1 1 1 0 1 1 0 0 0 0 1 1 1 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1 1 1 0 0 1
+  status          . . . . . . . D . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [57, 115)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 0 1 0 1 1 0 1 0 0 1 0 1 1 1 1 1 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 1 0 0 1 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0 1 0 1 1 1 0 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [115, 174)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 1 0 0 0 1 0 1 0 1 0 1 0 1 1 1 1 0 1 1 1 1 0 0 0 0 1 0 1 0 0 1 0 0 1 1 0 0 1 0 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [174, 233)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 0 1 1 1 1 0 1 0 0 0 0 1 0 0 0 1 0 1 1 0 1 1 1 1 1 1 0 1 1 0 1 0 1 0 1 0 1 1 0 1 0 1 0 1 0 0 1 0 1 1 1 0 0 1 1 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [233, 293)
+
+FAILED delimiter attempt 1: path=root, local attempt=1, X local start=138, delimiter=0000100101000110010001100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=2 (local attempt 2)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 293)
+Current lengths: |X|=300, |Y|=293, deletions=7
+Delimiter length: 25
+Delimiter: 1001001010111000010100000
+X delimiter local interval: [163, 188)
+X delimiter global interval: [163, 188)
+Theoretical Y local start: 159
+All exact Y local starts: [157]
+Chosen Y local interval: [157, 182)
+Chosen Y global interval: [157, 182)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1100100010110111110010100101100011100111001110000101101100110110000010010010101111001111110110000111100100011010001110011010110100101111100000100101000110010001100  |  {1001001010111000010100000}  |  1000001001100010101010111101111000010100100110010101101111010000100010110111111011010101011010101001011100111110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1100100010110111110010100111001110011100110000101101100110110000100100101011110011111011000011110010001101000111001101011010010111110000010010100011001000100  |  {1001001010111000010100000}  |  100000100110001001010111101111000010100100110010101101111010000100010110111111011010101011010101001011100111110
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   163/157
+X-right/Y-right lengths: 112/111
+FAILED delimiter attempt 3: path=rootL, local attempt=1, X local start=70, delimiter=01001010111100111111011
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=4 (local attempt 2)
+Current X global interval: [0, 163)
+Current Y global interval: [0, 157)
+Current lengths: |X|=163, |Y|=157, deletions=6
+Delimiter length: 23
+Delimiter: 00001111001000110100011
+X delimiter local interval: [93, 116)
+X delimiter global interval: [93, 116)
+Theoretical Y local start: 90
+All exact Y local starts: [88]
+Chosen Y local interval: [88, 111)
+Chosen Y global interval: [88, 111)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  110010001011011111001010010110001110011100111000010110110011011000001001001010111100111111011  |  {00001111001000110100011}  |  10011010110100101111100000100101000110010001100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1100100010110111110010100111001110011100110000101101100110110000100100101011110011111011  |  {00001111001000110100011}  |  1001101011010010111110000010010100011001000100
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   93/88
+X-right/Y-right lengths: 47/46
+STOP rootR: |X|=112, |Y|=111, deletions=1 <= W=2.
+FAILED delimiter attempt 5: path=rootLL, local attempt=1, X local start=36, delimiter=01110011100001011011
+FAILED delimiter attempt 6: path=rootLL, local attempt=2, X local start=56, delimiter=00110110000010010010
+FAILED delimiter attempt 7: path=rootLL, local attempt=3, X local start=16, delimiter=11001010010110001110
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=8 (local attempt 4)
+Current X global interval: [0, 93)
+Current Y global interval: [0, 88)
+Current lengths: |X|=93, |Y|=88, deletions=5
+Delimiter length: 20
+Delimiter: 11001000101101111100
+X delimiter local interval: [0, 20)
+X delimiter global interval: [0, 20)
+Theoretical Y local start: 0
+All exact Y local starts: [0]
+Chosen Y local interval: [0, 20)
+Chosen Y global interval: [0, 20)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  (empty)  |  {11001000101101111100}  |  1010010110001110011100111000010110110011011000001001001010111100111111011
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  (empty)  |  {11001000101101111100}  |  10100111001110011100110000101101100110110000100100101011110011111011
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   0/0
+X-right/Y-right lengths: 73/68
+STOP rootLR: |X|=47, |Y|=46, deletions=1 <= W=2.
+STOP rootLLL: |X|=0, |Y|=0, deletions=0 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLLR, depth=3, delimiter attempt=9 (local attempt 1)
+Current X global interval: [20, 93)
+Current Y global interval: [20, 88)
+Current lengths: |X|=73, |Y|=68, deletions=5
+Delimiter length: 19
+Delimiter: 0010110110011011000
+X delimiter local interval: [27, 46)
+X delimiter global interval: [47, 66)
+Theoretical Y local start: 25
+All exact Y local starts: [24]
+Chosen Y local interval: [24, 43)
+Chosen Y global interval: [44, 63)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101001011000111001110011100  |  {0010110110011011000}  |  001001001010111100111111011
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  101001110011100111001100  |  {0010110110011011000}  |  0100100101011110011111011
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   27/24
+X-right/Y-right lengths: 27/25
+FAILED delimiter attempt 10: path=rootLLRL, local attempt=1, X local start=6, delimiter=011000111001110
+FAILED delimiter attempt 11: path=rootLLRL, local attempt=2, X local start=0, delimiter=101001011000111
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 5
+Path=rootLLRL, depth=4, delimiter attempt=12 (local attempt 3)
+Current X global interval: [20, 47)
+Current Y global interval: [20, 44)
+Current lengths: |X|=27, |Y|=24, deletions=3
+Delimiter length: 15
+Delimiter: 111001110011100
+X delimiter local interval: [12, 27)
+X delimiter global interval: [32, 47)
+Theoretical Y local start: 9
+All exact Y local starts: [5]
+Chosen Y local interval: [5, 20)
+Chosen Y global interval: [25, 40)
+Displacement from theoretical position: -4
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101001011000  |  {111001110011100}  |  (empty)
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  10100  |  {111001110011100}  |  1100
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   12/5
+X-right/Y-right lengths: 0/4
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 111001110011100
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 99124
+========================================================================================
+Initial X length: 300
+Initial Y length: 294
+Total deletions: 6
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 0 1 1 1 0 1 0 1 0 0 0 1 1 1 1 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1 0 1 1 0 1 1 0 1 0 0 1 0 0 1 1 1 1 0 0
+  status          . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 59)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 0 0 1 1 1 1 1 0 0 1 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 1 1 1 1 0 0 1 1 0 0 1 1 1 1 0 1 0 1 1 0 0 1
+  status          . . . . . . . . . . . . . . . . . . D . . D D . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [59, 115)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 1 1 0 0 1 0 1 0 1 1 0 1 0 0 1 0 1 1 1 1 1 1 0 0 0 1 1 1 1 0 1 0 0 1 0 1 0 0 0 0 1 1 0 0 1 1 0 1 0 0 1 0 0 0 1 0 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [115, 175)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 0 0 0 1 1 1 1 0 0 1 0 0 0 0 1 0 1 0 0 0 1 0 1 1 1 0 0 0 0 1 0 1 0 1 1 1 0 1 0 0 1 1 1 0 0 0 0 1 0 0 1 1 1 0 0 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . .
+  Y indices represented here: [175, 234)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 0 0 0 0 1 0 1 1 1 1 1 0 0 0 1 1 0 1 1 0 1 1 0 0 1 1 1 1 1 0 0 1 1 1 1 0 1 1 0 1 1 1 0 1 0 0 1 0 1 1 0 1 1 0 0 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [234, 294)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 294)
+Current lengths: |X|=300, |Y|=294, deletions=6
+Delimiter length: 25
+Delimiter: 1111100011110100101000011
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [133]
+Chosen Y local interval: [133, 158)
+Chosen Y global interval: [133, 158)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101110101000111100010010000000000000100110110110100100111100000011111001111000011110000011110000001111001100111101011001111001010110100101  |  {1111100011110100101000011}  |  00110100100010101100001111001000010100010111000010101110100111000010011100111100001011111000110110110011111001111011011101001011011000001
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1011010100011110001001000000000000010011011011010010011110000001111100111100011000001111000001111001100111101011001111001010110100101  |  {1111100011110100101000011}  |  0011010010001010110000111100100001010001011100001010111010011100001001110111100001011111000110110110011111001111011011101001011011000001
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/133
+X-right/Y-right lengths: 137/136
+FAILED delimiter attempt 2: path=rootL, local attempt=1, X local start=58, delimiter=0000001111100111100001
+FAILED delimiter attempt 3: path=rootL, local attempt=2, X local start=80, delimiter=1110000011110000001111
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=4 (local attempt 3)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 133)
+Current lengths: |X|=138, |Y|=133, deletions=5
+Delimiter length: 22
+Delimiter: 1001101101101001001111
+X delimiter local interval: [36, 58)
+X delimiter global interval: [36, 58)
+Theoretical Y local start: 33
+All exact Y local starts: [35]
+Chosen Y local interval: [35, 57)
+Chosen Y global interval: [35, 57)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101110101000111100010010000000000000  |  {1001101101101001001111}  |  00000011111001111000011110000011110000001111001100111101011001111001010110100101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  10110101000111100010010000000000000  |  {1001101101101001001111}  |  0000001111100111100011000001111000001111001100111101011001111001010110100101
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   36/35
+X-right/Y-right lengths: 80/76
+STOP rootR: |X|=137, |Y|=136, deletions=1 <= W=2.
+STOP rootLL: |X|=36, |Y|=35, deletions=1 <= W=2.
+FAILED delimiter attempt 5: path=rootLR, local attempt=1, X local start=31, delimiter=1110000001111001100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLR, depth=2, delimiter attempt=6 (local attempt 2)
+Current X global interval: [58, 138)
+Current Y global interval: [57, 133)
+Current lengths: |X|=80, |Y|=76, deletions=4
+Delimiter length: 19
+Delimiter: 1111010110011110010
+X delimiter local interval: [50, 69)
+X delimiter global interval: [108, 127)
+Theoretical Y local start: 48
+All exact Y local starts: [46]
+Chosen Y local interval: [46, 65)
+Chosen Y global interval: [103, 122)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  00000011111001111000011110000011110000001111001100  |  {1111010110011110010}  |  10110100101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0000001111100111100011000001111000001111001100  |  {1111010110011110010}  |  10110100101
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   50/46
+X-right/Y-right lengths: 11/11
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLRL, depth=3, delimiter attempt=7 (local attempt 1)
+Current X global interval: [58, 108)
+Current Y global interval: [57, 103)
+Current lengths: |X|=50, |Y|=46, deletions=4
+Delimiter length: 17
+Delimiter: 00001111000001111
+X delimiter local interval: [17, 34)
+X delimiter global interval: [75, 92)
+Theoretical Y local start: 15
+All exact Y local starts: [23]
+Chosen Y local interval: [23, 40)
+Chosen Y global interval: [80, 97)
+Displacement from theoretical position: +8
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  00000011111001111  |  {00001111000001111}  |  0000001111001100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  00000011111001111000110  |  {00001111000001111}  |  001100
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   17/23
+X-right/Y-right lengths: 16/6
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 00001111000001111
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 170675
+========================================================================================
+Initial X length: 300
+Initial Y length: 293
+Total deletions: 7
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 0 1 1 0 0 1 0 0 0 0 1 1 0 0 1 1 0 1 1 1 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1 1 0 1 0 1 1 0 1 1 0 0 0 0 0 1 1 1 0 0 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . D . . . . .
+  Y indices represented here: [0, 58)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 1 1 0 1 1 0 1 1 0 1 1 0 0 1 1 0 1 0 0 0 1 0 1 0 1 1 0 0 1 1 0 0 1 0 0 1 1 0 0 1 0 1 0 1 1 0 0 1 0 1 1 1 1 0 1 1 1 0 0
+  status          . . D . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . .
+  Y indices represented here: [58, 115)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 0 0 0 1 1 0 1 1 1 0 1 0 0 0 0 0 0 1 0 1 0 1 0 1 0 1 1 0 0 1 0 1 0 1 1 0 1 0 0 1 0 0 0 0 1 1 0 0 1 1 1 1 1 0 1 1 1 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [115, 175)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 0 1 1 0 0 0 1 0 0 1 1 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0 1 1 0 0 0 1 1 0 0 1 1 0 1 1 0 1 0 1 1 1 0 1 0 0 0 0 1 0 0 0 1 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [175, 235)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 1 1 1 0 0 0 1 1 1 0 1 0 1 1 1 1 0 0 1 1 1 1 1 0 0 0 0 1 1 1 1 0 1 0 1 1 1 0 0 0 1 0 0 0 1 1 0 0 0 0 1 0 0 1 0 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . D . . . . . . . . . . . . .
+  Y indices represented here: [235, 293)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 293)
+Current lengths: |X|=300, |Y|=293, deletions=7
+Delimiter length: 25
+Delimiter: 1010101011001010110100100
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 134
+All exact Y local starts: [133]
+Chosen Y local interval: [133, 158)
+Chosen Y global interval: [133, 158)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101100100001100110111000001000010010011010110110000011100101011011011011001101000101011001100100110010101100101111011100000011011101000000  |  {1010101011001010110100100}  |  00110011111011100001100010011111101011110010110001100110110101110100001000100011100011101011110011111000011110101110001000110000100101110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1011001000011001101110000010000100100110101101100001100101010110110110110100010101100110010011001010110001111011100000011011101000000  |  {1010101011001010110100100}  |  001100111110111000011000100111111010111100101100011001101101011101000010001000111000111010111100111110000111010111000100010000100101110
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/133
+X-right/Y-right lengths: 137/135
+FAILED delimiter attempt 2: path=rootL, local attempt=1, X local start=58, delimiter=0101101101101100110100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=3 (local attempt 2)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 133)
+Current lengths: |X|=138, |Y|=133, deletions=5
+Delimiter length: 22
+Delimiter: 0101011001100100110010
+X delimiter local interval: [80, 102)
+X delimiter global interval: [80, 102)
+Theoretical Y local start: 77
+All exact Y local starts: [76]
+Chosen Y local interval: [76, 98)
+Chosen Y global interval: [76, 98)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  10110010000110011011100000100001001001101011011000001110010101101101101100110100  |  {0101011001100100110010}  |  101100101111011100000011011101000000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1011001000011001101110000010000100100110101101100001100101010110110110110100  |  {0101011001100100110010}  |  10110001111011100000011011101000000
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   80/76
+X-right/Y-right lengths: 36/35
+STOP rootR: |X|=137, |Y|=135, deletions=2 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=4 (local attempt 1)
+Current X global interval: [0, 80)
+Current Y global interval: [0, 76)
+Current lengths: |X|=80, |Y|=76, deletions=4
+Delimiter length: 19
+Delimiter: 1001001101011011000
+X delimiter local interval: [31, 50)
+X delimiter global interval: [31, 50)
+Theoretical Y local start: 29
+All exact Y local starts: [31]
+Chosen Y local interval: [31, 50)
+Chosen Y global interval: [31, 50)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1011001000011001101110000010000  |  {1001001101011011000}  |  001110010101101101101100110100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1011001000011001101110000010000  |  {1001001101011011000}  |  01100101010110110110110100
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   31/31
+X-right/Y-right lengths: 30/26
+STOP rootLR: |X|=36, |Y|=35, deletions=1 <= W=2.
+STOP rootLLL: |X|=31, |Y|=31, deletions=0 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLLR, depth=3, delimiter attempt=5 (local attempt 1)
+Current X global interval: [50, 80)
+Current Y global interval: [50, 76)
+Current lengths: |X|=30, |Y|=26, deletions=4
+Delimiter length: 15
+Delimiter: 010110110110110
+X delimiter local interval: [8, 23)
+X delimiter global interval: [58, 73)
+Theoretical Y local start: 6
+All exact Y local starts: [8]
+Chosen Y local interval: [8, 23)
+Chosen Y global interval: [58, 73)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  00111001  |  {010110110110110}  |  0110100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  01100101  |  {010110110110110}  |  100
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   8/8
+X-right/Y-right lengths: 7/3
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 010110110110110
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 229105
+========================================================================================
+Initial X length: 300
+Initial Y length: 293
+Total deletions: 7
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 1 0 1 1 0 1 0 1 0 1 0 1 0 1 1 1 1 1 1 0 0 0 0 1 1 0 0 1 0 1 1 0 0 0 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0 0 1 0 0 0 1 1 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 60)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      1 1 1 1 1 1 0 0 0 0 0 0 1 1 1 1 1 0 0 1 1 1 1 1 0 0 1 0 0 0 1 1 0 0 1 1 0 0 0 0 0 1 1 0 1 0 0 0 1 1 0 0 1 1 1 0 1 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [60, 119)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 0 0 1 0 0 1 0 0 0 1 1 0 0 1 1 0 1 0 1 1 0 0 0 1 0 1 0 1 1 0 1 1 0 0 0 1 0 1 0 1 1 0 1 0 1 1 0 0 0 1 0 0 1 1 0 1 1 1 0
+  status          . . . . . . . . . D . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . .
+  Y indices represented here: [119, 176)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 1 1 1 1 1 0 1 1 0 1 1 1 1 0 0 0 0 1 0 1 1 0 1 1 0 0 0 0 1 1 0 1 1 1 0 1 1 0 1 0 1 1 1 0 0 1 0 1 1 0 0 1 0 0 0 0 1 1 0
+  status          . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [176, 235)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 0 0 0 0 1 1 0 1 1 0 1 1 0 1 1 1 1 1 0 1 0 1 0 1 0 1 1 1 0 0 0 0 0 1 0 0 1 1 0 0 1 1 1 1 1 1 1 1 0 1 1 0 1 1 1 1 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . D
+  Y indices represented here: [235, 293)
+
+FAILED delimiter attempt 1: path=root, local attempt=1, X local start=138, delimiter=0110001010110110001010110
+FAILED delimiter attempt 2: path=root, local attempt=2, X local start=163, delimiter=1011000100110111001111101
+FAILED delimiter attempt 3: path=root, local attempt=3, X local start=113, delimiter=1101111100100100011001101
+FAILED delimiter attempt 4: path=root, local attempt=4, X local start=188, delimiter=1011110000101101100001101
+FAILED delimiter attempt 5: path=root, local attempt=5, X local start=88, delimiter=0011001100000110100011001
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=6 (local attempt 6)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 293)
+Current lengths: |X|=300, |Y|=293, deletions=7
+Delimiter length: 25
+Delimiter: 1101101011100101100100001
+X delimiter local interval: [213, 238)
+X delimiter global interval: [213, 238)
+Theoretical Y local start: 209
+All exact Y local starts: [208]
+Chosen Y local interval: [208, 233)
+Chosen Y global interval: [208, 233)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  010110101010101111110000110010110001111111111011100100011010111111000000111110011111001000110011000001101000110011101111100100100011001101011000101011011000101011010110001001101110011111011011110000101101100001101  |  {1101101011100101100100001}  |  10100001101101101111101010101110000010011001111111101101111000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0101101010101011111100001100101100011111111110111001000110101111110000001111100111110010001100110000110100011001110111110010010011001101011000100110110001010110101100100110111001111101101111000101101100001101  |  {1101101011100101100100001}  |  101000011011011011111010101011100000100110011111110110111100
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   213/208
+X-right/Y-right lengths: 62/60
+FAILED delimiter attempt 7: path=rootL, local attempt=1, X local start=94, delimiter=110000011010001100111011
+FAILED delimiter attempt 8: path=rootL, local attempt=2, X local start=118, delimiter=111001001000110011010110
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=9 (local attempt 3)
+Current X global interval: [0, 213)
+Current Y global interval: [0, 208)
+Current lengths: |X|=213, |Y|=208, deletions=5
+Delimiter length: 24
+Delimiter: 001111100111110010001100
+X delimiter local interval: [70, 94)
+X delimiter global interval: [70, 94)
+Theoretical Y local start: 68
+All exact Y local starts: [70]
+Chosen Y local interval: [70, 94)
+Chosen Y global interval: [70, 94)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0101101010101011111100001100101100011111111110111001000110101111110000  |  {001111100111110010001100}  |  11000001101000110011101111100100100011001101011000101011011000101011010110001001101110011111011011110000101101100001101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0101101010101011111100001100101100011111111110111001000110101111110000  |  {001111100111110010001100}  |  110000110100011001110111110010010011001101011000100110110001010110101100100110111001111101101111000101101100001101
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   70/70
+X-right/Y-right lengths: 119/114
+STOP rootR: |X|=62, |Y|=60, deletions=2 <= W=2.
+STOP rootLL: |X|=70, |Y|=70, deletions=0 <= W=2.
+FAILED delimiter attempt 10: path=rootLR, local attempt=1, X local start=49, delimiter=010101101100010101101
+FAILED delimiter attempt 11: path=rootLR, local attempt=2, X local start=70, delimiter=011000100110111001111
+FAILED delimiter attempt 12: path=rootLR, local attempt=3, X local start=28, delimiter=010010001100110101100
+FAILED delimiter attempt 13: path=rootLR, local attempt=4, X local start=91, delimiter=101101111000010110110
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLR, depth=2, delimiter attempt=14 (local attempt 5)
+Current X global interval: [94, 213)
+Current Y global interval: [94, 208)
+Current lengths: |X|=119, |Y|=114, deletions=5
+Delimiter length: 21
+Delimiter: 110100011001110111110
+X delimiter local interval: [7, 28)
+X delimiter global interval: [101, 122)
+Theoretical Y local start: 5
+All exact Y local starts: [6]
+Chosen Y local interval: [6, 27)
+Chosen Y global interval: [100, 121)
+Displacement from theoretical position: +1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1100000  |  {110100011001110111110}  |  0100100011001101011000101011011000101011010110001001101110011111011011110000101101100001101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  110000  |  {110100011001110111110}  |  010010011001101011000100110110001010110101100100110111001111101101111000101101100001101
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   7/6
+X-right/Y-right lengths: 91/87
+STOP rootLRL: |X|=7, |Y|=6, deletions=1 <= W=2.
+FAILED delimiter attempt 15: path=rootLRR, local attempt=1, X local start=35, delimiter=01011010110001001101
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLRR, depth=3, delimiter attempt=16 (local attempt 2)
+Current X global interval: [122, 213)
+Current Y global interval: [121, 208)
+Current lengths: |X|=91, |Y|=87, deletions=4
+Delimiter length: 20
+Delimiter: 11001111101101111000
+X delimiter local interval: [55, 75)
+X delimiter global interval: [177, 197)
+Theoretical Y local start: 53
+All exact Y local starts: [52]
+Chosen Y local interval: [52, 72)
+Chosen Y global interval: [173, 193)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0100100011001101011000101011011000101011010110001001101  |  {11001111101101111000}  |  0101101100001101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0100100110011010110001001101100010101101011001001101  |  {11001111101101111000}  |  101101100001101
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   55/52
+X-right/Y-right lengths: 16/15
+FAILED delimiter attempt 17: path=rootLRRL, local attempt=1, X local start=18, delimiter=100010101101100010
+FAILED delimiter attempt 18: path=rootLRRL, local attempt=2, X local start=36, delimiter=101101011000100110
+FAILED delimiter attempt 19: path=rootLRRL, local attempt=3, X local start=0, delimiter=010010001100110101
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 5
+Path=rootLRRL, depth=4, delimiter attempt=20 (local attempt 4)
+Current X global interval: [122, 177)
+Current Y global interval: [121, 173)
+Current lengths: |X|=55, |Y|=52, deletions=3
+Delimiter length: 18
+Delimiter: 011010110001001101
+X delimiter local interval: [37, 55)
+X delimiter global interval: [159, 177)
+Theoretical Y local start: 34
+All exact Y local starts: [10]
+Chosen Y local interval: [10, 28)
+Chosen Y global interval: [131, 149)
+Displacement from theoretical position: -24
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0100100011001101011000101011011000101  |  {011010110001001101}  |  (empty)
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0100100110  |  {011010110001001101}  |  100010101101011001001101
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   37/10
+X-right/Y-right lengths: 0/24
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 011010110001001101
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 240445
+========================================================================================
+Initial X length: 300
+Initial Y length: 296
+Total deletions: 4
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 0 0 1 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0 0 1 0 1 0 0 0 1 1 0 1 1 1 0 1 0 0 0 1 0 1 1 1 0 1 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 60)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 1 1 1 0 1 1 1 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 0 0 0 1 1 1 0 0 1 1 1 0 0 1 0 0 1 0 0 1 1 1 1 0 1 0 0 1 0 0 1 0 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . D . . . .
+  Y indices represented here: [60, 118)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 0 0 0 0 0 0 1 0 1 0 0 1 0 1 0 1 0 1 0 0 1 1 0 0 1 1 0 0 1 0 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0 0 1 0 0 1 1 1 1 0 0 1 1 0 1
+  status          . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [118, 177)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 1 1 1 0 0 1 1 0 1 0 0 0 0 0 0 1 1 0 0 1 0 1 0 1 1 0 1 0 0 1 1 1 0 1 0 0 1 1 1 1 0 1 1 1 0 1 0 1 1 1 0 0 0 1 0 0 1 0 0
+  status          . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [177, 236)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 0 1 1 1 0 0 0 1 0 1 0 1 1 1 0 1 0 0 1 0 0 1 1 0 1 0 0 1 0 1 1 1 0 0 0 0 1 0 1 0 1 0 1 0 0 1 1 0 0 0 1 0 1 1 0 1 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [236, 296)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 296)
+Current lengths: |X|=300, |Y|=296, deletions=4
+Delimiter length: 25
+Delimiter: 1001100110010111010000011
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 136
+All exact Y local starts: [135]
+Chosen Y local interval: [135, 160)
+Chosen Y global interval: [135, 160)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000111110101111001001010001101110100010111010000001000110001001110111000000000011111100011100111001001001111010010010000000000010100101010  |  {1001100110010111010000011}  |  11001001111001101011100110100000011001010110100111010011110111010111000100100001110001010111010010011010010111000010101010011000101101111
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  000111110101111001001010001101110100010111010000001000110001001110111000000000011111100011100111001001011110100100000000000000100101010  |  {1001100110010111010000011}  |  1100100111100110101110110100000011001010110100111010011110111010111000100100001110001010111010010011010010111000010101010011000101101111
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/135
+X-right/Y-right lengths: 137/136
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 135)
+Current lengths: |X|=138, |Y|=135, deletions=3
+Delimiter length: 22
+Delimiter: 0100111011100000000001
+X delimiter local interval: [58, 80)
+X delimiter global interval: [58, 80)
+Theoretical Y local start: 56
+All exact Y local starts: [58]
+Chosen Y local interval: [58, 80)
+Chosen Y global interval: [58, 80)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0001111101011110010010100011011101000101110100000010001100  |  {0100111011100000000001}  |  1111100011100111001001001111010010010000000000010100101010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0001111101011110010010100011011101000101110100000010001100  |  {0100111011100000000001}  |  1111100011100111001001011110100100000000000000100101010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   58/58
+X-right/Y-right lengths: 58/55
+STOP rootR: |X|=137, |Y|=136, deletions=1 <= W=2.
+STOP rootLL: |X|=58, |Y|=58, deletions=0 <= W=2.
+FAILED delimiter attempt 3: path=rootLR, local attempt=1, X local start=20, delimiter=010011110100100100
+FAILED delimiter attempt 4: path=rootLR, local attempt=2, X local start=38, delimiter=000000000101001010
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLR, depth=2, delimiter attempt=5 (local attempt 3)
+Current X global interval: [80, 138)
+Current Y global interval: [80, 135)
+Current lengths: |X|=58, |Y|=55, deletions=3
+Delimiter length: 18
+Delimiter: 111000111001110010
+X delimiter local interval: [2, 20)
+X delimiter global interval: [82, 100)
+Theoretical Y local start: 0
+All exact Y local starts: [2]
+Chosen Y local interval: [2, 20)
+Chosen Y global interval: [82, 100)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  11  |  {111000111001110010}  |  01001111010010010000000000010100101010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11  |  {111000111001110010}  |  01011110100100000000000000100101010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   2/2
+X-right/Y-right lengths: 38/35
+STOP rootLRL: |X|=2, |Y|=2, deletions=0 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLRR, depth=3, delimiter attempt=6 (local attempt 1)
+Current X global interval: [100, 138)
+Current Y global interval: [100, 135)
+Current lengths: |X|=38, |Y|=35, deletions=3
+Delimiter length: 16
+Delimiter: 0100100000000000
+X delimiter local interval: [11, 27)
+X delimiter global interval: [111, 127)
+Theoretical Y local start: 9
+All exact Y local starts: [7]
+Chosen Y local interval: [7, 23)
+Chosen Y global interval: [107, 123)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  01001111010  |  {0100100000000000}  |  10100101010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0101111  |  {0100100000000000}  |  000100101010
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   11/7
+X-right/Y-right lengths: 11/12
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 0100100000000000
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 257894
+========================================================================================
+Initial X length: 300
+Initial Y length: 296
+Total deletions: 4
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 0 0 1 1 1 0 1 0 1 0 0 1 0 1 0 0 0 0 0 0 1 0 1 0 1 1 0 0 1 0 1 1 0 0 0 0 0 0 1 1 0 1 1 0 1 0 1 0 0 0 1 1 1 0 0 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 60)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 1 1 1 0 1 0 1 0 0 0 1 0 1 0 1 0 1 1 1 0 1 0 1 0 0 0 0 1 0 0 1 0 0 0 0 1 0 1 1 0 1 0 0 0 0 1 0 0 1 0 0 0 0 1 0 1 1 0 1
+  status          . . . D . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [60, 117)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 1 1 0 0 1 0 1 0 0 1 0 0 0 0 1 1 0 1 0 1 0 0 0 1 1 0 0 0 1 1 1 1 1 0 1 1 0 1 1 1 0 1 1 0 0 1 1 0 1 0 0 1 0 0 1 0 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . .
+  Y indices represented here: [117, 176)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 1 0 0 1 1 0 0 0 1 0 1 1 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 1 1 1 0 0 1 1 1 0 0 0 0 0 1 1 0 0 0 0 1 0 1 1 0 0 0 1 0 1 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [176, 236)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 1 0 0 0 1 1 0 0 0 0 1 1 1 1 0 1 0 1 1 0 1 0 1 0 0 1 0 0 0 0 1 1 1 1 1 1 0 0 0 1 0 0 0 1 0 1 1 0 1 1 1 1 0 1 0 0 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [236, 296)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 296)
+Current lengths: |X|=300, |Y|=296, deletions=4
+Delimiter length: 25
+Delimiter: 1010001100011111011011101
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 136
+All exact Y local starts: [135]
+Chosen Y local interval: [135, 160)
+Chosen Y global interval: [135, 160)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000111010100101000000101011001011000000110110101000111000001011101010001010101110101000010010000101101000010010000101101111001010010000110  |  {1010001100011111011011101}  |  10011010010010010110011000101110110011010010111100111000001100001011000101101010001100001111010110101001000011111100010001011011110100111
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  000111010100101000000101011001011000000110110101000111000001011010100010100111010100001001000010101000010010000101101111001010010000110  |  {1010001100011111011011101}  |  1011010010010010110011000101110110011010010111100111000001100001011000101101010001100001111010110101001000011111100010001011011110100111
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/135
+X-right/Y-right lengths: 137/136
+FAILED delimiter attempt 2: path=rootL, local attempt=1, X local start=58, delimiter=0101110101000101010111
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=3 (local attempt 2)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 135)
+Current lengths: |X|=138, |Y|=135, deletions=3
+Delimiter length: 22
+Delimiter: 0101000010010000101101
+X delimiter local interval: [80, 102)
+X delimiter global interval: [80, 102)
+Theoretical Y local start: 78
+All exact Y local starts: [95]
+Chosen Y local interval: [95, 117)
+Chosen Y global interval: [95, 117)
+Displacement from theoretical position: +17
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  00011101010010100000010101100101100000011011010100011100000101110101000101010111  |  {0101000010010000101101}  |  000010010000101101111001010010000110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  00011101010010100000010101100101100000011011010100011100000101101010001010011101010000100100001  |  {0101000010010000101101}  |  111001010010000110
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   80/95
+X-right/Y-right lengths: 36/18
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 0101000010010000101101
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 299859
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 0 0 1 0 1 0 1 0 1 1 0 1 1 0 1 0 1 0 0 1 0 0 0 0 0 1 0 1 0 0 0 0 1 0 1 0 0 0 0 1 0 1 0 0 0 0 1 1 0 1 1 0 0 1 1 1 1 0 1
+  status          . . . . . . . . . . . . . . . . . D . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . .
+  Y indices represented here: [0, 57)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 0 1 1 1 1 0 1 1 0 1 0 1 1 1 0 0 1 1 1 1 1 1 0 1 1 0 0 1 0 0 0 0 1 1 1 1 1 0 1 0 1 1 1 1 0 0 1 1 1 0 1 1 0 1 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [57, 117)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 1 1 0 0 0 1 1 0 1 0 1 0 0 1 1 0 0 0 1 1 1 1 0 0 1 0 1 1 1 0 0 1 1 1 1 1 1 0 0 1 0 1 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [117, 177)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 1 1 1 0 0 1 1 0 0 0 1 1 1 0 1 0 0 0 0 1 0 1 0 1 1 0 0 1 0 1 1 0 1 1 0 1 1 1 1 1 0 1 1 1 0 0 0 1 1 0 0 1 0 1 0 0 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [177, 237)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 1 0 1 0 0 1 1 1 0 1 0 0 1 1 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0 1 0 0 0 0 0 0 1 0 1 0 1 1 1 1 1 1 0 0 1 1 0 1 1 0 0 1 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [237, 295)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 0011010100110001111001011
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [135]
+Chosen Y local interval: [135, 160)
+Chosen Y global interval: [135, 160)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000101010110110101001000001010000101000010100001101100111101000111101101011100111111011001000011111010111100111011010001001010010010010110  |  {0011010100110001111001011}  |  10011111100101001111100110001110100001010110010110110111110111000110010100110010100111010011000010000011110100000010101111110011011001111
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  000101010110110100010000010000010100001010000110110111101000111101101011100111111011001000011111010111100111011010001001010010010010110  |  {0011010100110001111001011}  |  100111111001010011111001100011101000010101100101101101111101110001100101001100101001110100110000000001111000000010101111110011011001111
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/135
+X-right/Y-right lengths: 137/135
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 135)
+Current lengths: |X|=138, |Y|=135, deletions=3
+Delimiter length: 22
+Delimiter: 0100011110110101110011
+X delimiter local interval: [58, 80)
+X delimiter global interval: [58, 80)
+Theoretical Y local start: 56
+All exact Y local starts: [55]
+Chosen Y local interval: [55, 77)
+Chosen Y global interval: [55, 77)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0001010101101101010010000010100001010000101000011011001111  |  {0100011110110101110011}  |  1111011001000011111010111100111011010001001010010010010110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0001010101101101000100000100000101000010100001101101111  |  {0100011110110101110011}  |  1111011001000011111010111100111011010001001010010010010110
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   58/55
+X-right/Y-right lengths: 58/58
+STOP rootR: |X|=137, |Y|=135, deletions=2 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=3 (local attempt 1)
+Current X global interval: [0, 58)
+Current Y global interval: [0, 55)
+Current lengths: |X|=58, |Y|=55, deletions=3
+Delimiter length: 18
+Delimiter: 100000101000010100
+X delimiter local interval: [20, 38)
+X delimiter global interval: [20, 38)
+Theoretical Y local start: 18
+All exact Y local starts: [25]
+Chosen Y local interval: [25, 43)
+Chosen Y global interval: [25, 43)
+Displacement from theoretical position: +7
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  00010101011011010100  |  {100000101000010100}  |  00101000011011001111
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0001010101101101000100000  |  {100000101000010100}  |  001101101111
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   20/25
+X-right/Y-right lengths: 20/12
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 100000101000010100
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 301116
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 1 1 1 0 0 1 0 1 0 1 1 1 1 0 1 1 1 0 0 0 0 1 1 1 0 0 1 0 0 0 0 0 1 1 0 0 0 0 1 0 1 0 0 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 60)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 0 0 0 1 0 1 0 0 1 1 0 0 0 1 1 1 0 1 1 1 1 0 0 1 0 0 1 1 1 0 0 1 1 0 1 0 1 1 0 0 0 1 1 0 1 1 0 0 1 0 0 1 0 1 1 1 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [60, 120)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 1 0 0 0 1 1 1 0 0 0 1 0 1 1 0 0 1 0 0 0 0 0 1 0 0 0 1 1 1 1 1 1 1 0 0 0 0 1 1 0 0 0 1 1 0 0 1 1 1 0 1 0 0 0 1 1 0 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . D . . . . . . . . . . . . .
+  Y indices represented here: [120, 178)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 1 1 1 1 0 0 0 0 1 1 1 1 1 1 0 0 0 1 1 0 0 0 0 1 0 1 0 1 1 0 0 0 0 0 0 0 1 0 1 0 1 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [178, 237)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 0 1 0 0 1 1 0 1 1 1 0 0 1 1 1 1 0 1 0 1 0 0 0 0 0 1 0 0 0 1 1 1 1 1 1 1 0 0 0 0 1 1 0 0 0 1 1 1 1 0 0 1 0 1 1 0 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . D . . . .
+  Y indices represented here: [237, 295)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 0000010001111111000011000
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [258]
+Chosen Y local interval: [258, 283)
+Chosen Y global interval: [258, 283)
+Displacement from theoretical position: +123
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000100000001100111001010111101110000111001000001100001010011000001010011000111011110010011100110101100011011001001011100010001110001011001  |  {0000010001111111000011000}  |  11001110100011011100000000001011011110000111111000110000101011000000010101101001001101110011110101000001000111111100001100011110010110010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  000100000001100111001010111101110000111001000001100001010011000001010011000111011110010011100110101100011011001001011100010001110001011001000001000111111000011000110111010001101110000000000101101111000011111000110000101011000000010101101001001101110011110101  |  {0000010001111111000011000}  |  111100110010
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   138/258
+X-right/Y-right lengths: 137/12
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 0000010001111111000011000
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 308030
+========================================================================================
+Initial X length: 300
+Initial Y length: 296
+Total deletions: 4
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 0 0 1 1 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1 1 1 0 0 0 1 1 1 0 0 0 1 1 1 0 0 1 1 1 0 1 0 0 0 1 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . D . . . . . . . . . . . . . . . . D . . . . . . .
+  Y indices represented here: [0, 57)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 0 1 0 0 1 1 1 1 1 1 1 0 1 1 0 0 0 0 0 1 0 0 1 1 1 1 1 1 0 1 1 1 1 1 0 1 0 0 1 0 0 1 1 0 0 0 0 0 1 1 0 0 1 0 1 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [57, 117)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 0 1 1 0 1 0 0 1 1 1 0 0 0 1 0 1 0 1 0 0 1 1 1 0 1 1 0 1 1 1 0 1 1 1 0 0 0 0 0 0 0 0 1 1 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [117, 177)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 0 0 1 1 0 0 0 1 0 0 1 0 1 0 1 1 0 1 0 1 0 1 0 1 0 1 0 1 1 0 1 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 1 1 0 1 0 1 0 1 1 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [177, 236)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 0 1 0 1 0 0 0 0 0 0 1 0 1 1 0 0 0 1 0 0 1 1 0 0 0 1 1 1 0 0 1 0 0 0 1 1 1 0 1 1 0 0 1 1 0 1 1 1 0 1 0 0 1 0 0 1 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [236, 296)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 296)
+Current lengths: |X|=300, |Y|=296, deletions=4
+Delimiter length: 25
+Delimiter: 1001110110111011100000000
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 136
+All exact Y local starts: [135]
+Chosen Y local interval: [135, 160)
+Chosen Y global interval: [135, 160)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  100111001110101100011100011100011100111010001100000010100000000100111111101100000100111111011111010010011000001100101101101101001110001010  |  {1001110110111011100000000}  |  11010000100010000000110001001010110101010101011010000001110000000110101011010101010000001011000100110001110010001110110011011101001001111
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  100111001110101100011100011100111011101000110000000100000000100111111101100000100111111011111010010011000001100101101101101001110001010  |  {1001110110111011100000000}  |  1101000010001000000011000100101011010101010101010000001110000000110101011010101010000001011000100110001110010001110110011011101001001111
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/135
+X-right/Y-right lengths: 137/136
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 135)
+Current lengths: |X|=138, |Y|=135, deletions=3
+Delimiter length: 22
+Delimiter: 0000010011111110110000
+X delimiter local interval: [58, 80)
+X delimiter global interval: [58, 80)
+Theoretical Y local start: 56
+All exact Y local starts: [55]
+Chosen Y local interval: [55, 77)
+Chosen Y global interval: [55, 77)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1001110011101011000111000111000111001110100011000000101000  |  {0000010011111110110000}  |  0100111111011111010010011000001100101101101101001110001010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1001110011101011000111000111001110111010001100000001000  |  {0000010011111110110000}  |  0100111111011111010010011000001100101101101101001110001010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   58/55
+X-right/Y-right lengths: 58/58
+STOP rootR: |X|=137, |Y|=136, deletions=1 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=3 (local attempt 1)
+Current X global interval: [0, 58)
+Current Y global interval: [0, 55)
+Current lengths: |X|=58, |Y|=55, deletions=3
+Delimiter length: 18
+Delimiter: 110001110001110011
+X delimiter local interval: [20, 38)
+X delimiter global interval: [20, 38)
+Theoretical Y local start: 18
+All exact Y local starts: [14]
+Chosen Y local interval: [14, 32)
+Chosen Y global interval: [14, 32)
+Displacement from theoretical position: -4
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  10011100111010110001  |  {110001110001110011}  |  10100011000000101000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  10011100111010  |  {110001110001110011}  |  10111010001100000001000
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   20/14
+X-right/Y-right lengths: 20/23
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 110001110001110011
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 318853
+========================================================================================
+Initial X length: 300
+Initial Y length: 293
+Total deletions: 7
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 1 1 0 0 0 0 1 1 0 0 1 1 0 0 1 1 0 1 0 0 1 1 1 0 1 0 0 1 1 0 0 1 1 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 1 0 1 1 1 0 0 1 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . .
+  Y indices represented here: [0, 59)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 1 1 0 0 1 0 0 0 1 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 1 1 0 0 1 0 0 1 0 0 0 0 1 1 1 1 1 0 1
+  status          . . . . . . . . . . . . . . . . D . . . . . . . . . D . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [59, 116)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 0 1 0 0 0 0 0 1 0 1 0 0 1 1 1 0 0 0 1 1 0 0 0 0 0 0 0 1 1 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . D
+  Y indices represented here: [116, 174)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 1 0 1 1 1 0 1 0 1 0 1 1 1 0 0 0 1 1 1 1 0 1 0 1 0 0 0 0 0 1 0 1 1 1 0 0 0 0 1 0 1 0 0 1 0 0 0 1 1 1 1 1 1 0 0 1 1 1 1
+  status          . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [174, 233)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 1 0 0 1 1 1 0 0 1 1 0 1 1 1 1 0 0 1 0 0 1 1 1 1 1 0 0 1 1 0 0 1 1 0 1 1 1 0 0 1 1 1 1 0 0 0 1 1 1 0 0 1 1 1 1 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [233, 293)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 293)
+Current lengths: |X|=300, |Y|=293, deletions=7
+Delimiter length: 25
+Delimiter: 0110000000110010010100000
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 134
+All exact Y local starts: [134]
+Chosen Y local interval: [134, 159)
+Chosen Y global interval: [134, 159)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  111000011001100110100111010011001100001100000100010111001101010000010010000110010001001000010010000011100100100001111101001000001010011100  |  {0110000000110010010100000}  |  00010000010000100110111010101110001111010100000101110000101001000111111001111110011100110111100100111110011001101110011110001110011110001
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11100001100110011010011101001100110000110000010000111001101010000010010000100100010000001001000011100100100001111101001000001010011100  |  {0110000000110010010100000}  |  00010000010001011011010101110001111010100000101110000101001000111111001111110011100110111100100111110011001101110011110001110011110001
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/134
+X-right/Y-right lengths: 137/134
+FAILED delimiter attempt 2: path=rootL, local attempt=1, X local start=58, delimiter=0101000001001000011001
+FAILED delimiter attempt 3: path=rootL, local attempt=2, X local start=80, delimiter=0001001000010010000011
+FAILED delimiter attempt 4: path=rootL, local attempt=3, X local start=36, delimiter=0011000001000101110011
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=5 (local attempt 4)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 134)
+Current lengths: |X|=138, |Y|=134, deletions=4
+Delimiter length: 22
+Delimiter: 1001001000011111010010
+X delimiter local interval: [102, 124)
+X delimiter global interval: [102, 124)
+Theoretical Y local start: 100
+All exact Y local starts: [98]
+Chosen Y local interval: [98, 120)
+Chosen Y global interval: [98, 120)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  111000011001100110100111010011001100001100000100010111001101010000010010000110010001001000010010000011  |  {1001001000011111010010}  |  00001010011100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11100001100110011010011101001100110000110000010000111001101010000010010000100100010000001001000011  |  {1001001000011111010010}  |  00001010011100
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   102/98
+X-right/Y-right lengths: 14/14
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootR, depth=1, delimiter attempt=6 (local attempt 1)
+Current X global interval: [163, 300)
+Current Y global interval: [159, 293)
+Current lengths: |X|=137, |Y|=134, deletions=3
+Delimiter length: 22
+Delimiter: 0100100011111100111111
+X delimiter local interval: [57, 79)
+X delimiter global interval: [220, 242)
+Theoretical Y local start: 56
+All exact Y local starts: [54]
+Chosen Y local interval: [54, 76)
+Chosen Y global interval: [213, 235)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000100000100001001101110101011100011110101000001011100001  |  {0100100011111100111111}  |  0011100110111100100111110011001101110011110001110011110001
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  000100000100010110110101011100011110101000001011100001  |  {0100100011111100111111}  |  0011100110111100100111110011001101110011110001110011110001
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   57/54
+X-right/Y-right lengths: 58/58
+FAILED delimiter attempt 7: path=rootLL, local attempt=1, X local start=41, delimiter=000010001011100110101
+FAILED delimiter attempt 8: path=rootLL, local attempt=2, X local start=62, delimiter=000001001000011001000
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLL, depth=2, delimiter attempt=9 (local attempt 3)
+Current X global interval: [0, 102)
+Current Y global interval: [0, 98)
+Current lengths: |X|=102, |Y|=98, deletions=4
+Delimiter length: 21
+Delimiter: 011101001100110000110
+X delimiter local interval: [20, 41)
+X delimiter global interval: [20, 41)
+Theoretical Y local start: 18
+All exact Y local starts: [20]
+Chosen Y local interval: [20, 41)
+Chosen Y global interval: [20, 41)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  11100001100110011010  |  {011101001100110000110}  |  0000100010111001101010000010010000110010001001000010010000011
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11100001100110011010  |  {011101001100110000110}  |  000010000111001101010000010010000100100010000001001000011
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   20/20
+X-right/Y-right lengths: 61/57
+STOP rootLR: |X|=14, |Y|=14, deletions=0 <= W=2.
+FAILED delimiter attempt 10: path=rootRL, local attempt=1, X local start=19, delimiter=011101010111000111
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 5
+Path=rootRL, depth=2, delimiter attempt=11 (local attempt 2)
+Current X global interval: [163, 220)
+Current Y global interval: [159, 213)
+Current lengths: |X|=57, |Y|=54, deletions=3
+Delimiter length: 18
+Delimiter: 101010000010111000
+X delimiter local interval: [37, 55)
+X delimiter global interval: [200, 218)
+Theoretical Y local start: 36
+All exact Y local starts: [34]
+Chosen Y local interval: [34, 52)
+Chosen Y global interval: [193, 211)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0001000001000010011011101010111000111  |  {101010000010111000}  |  01
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0001000001000101101101010111000111  |  {101010000010111000}  |  01
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   37/34
+X-right/Y-right lengths: 2/2
+STOP rootRR: |X|=58, |Y|=58, deletions=0 <= W=2.
+STOP rootLLL: |X|=20, |Y|=20, deletions=0 <= W=2.
+FAILED delimiter attempt 12: path=rootLLR, local attempt=1, X local start=21, delimiter=000001001000011001
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 6
+Path=rootLLR, depth=3, delimiter attempt=13 (local attempt 2)
+Current X global interval: [41, 102)
+Current Y global interval: [41, 98)
+Current lengths: |X|=61, |Y|=57, deletions=4
+Delimiter length: 18
+Delimiter: 000100100001001000
+X delimiter local interval: [39, 57)
+X delimiter global interval: [80, 98)
+Theoretical Y local start: 37
+All exact Y local starts: [22]
+Chosen Y local interval: [22, 40)
+Chosen Y global interval: [63, 81)
+Displacement from theoretical position: -15
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000010001011100110101000001001000011001  |  {000100100001001000}  |  0011
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0000100001110011010100  |  {000100100001001000}  |  10000001001000011
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   39/22
+X-right/Y-right lengths: 4/17
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 000100100001001000
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 328254
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 1 0 0 1 1 1 1 0 0 0 0 0 0 0 0 1 1 1 1 0 1 1 1 1 0 1 1 1 1 0 1 1 1 1 0 1 1 1 0 0 0 0 0 1 1 1 0 1 0 1 1 0 0 1 1 1 0 1 1
+  status          . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . D . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 57)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 0 1 1 1 0 1 1 1 1 0 0 0 0 0 0 1 1 1 1 1 1 0 0 0 0 1 0 0 1 1 0 1 1 0 1 1 0 0 1 0 0 0 1 0 0 1 1 1 0 1 0 0 0 1 0 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [57, 117)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 1 0 0 1 0 1 0 1 1 1 1 0 0 0 0 1 0 0 0 1 0 1 1 0 1 0 0 1 1 0 1 0 0 0 0 1 1 1 1 1 0 1 0 0 1 1 1 0 0 1 0 0 1 1 1 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [117, 177)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 1 0 1 1 1 0 1 0 1 0 1 0 1 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 1 1 0 1 0 0 0 1 1 0 1 1 0 0 0 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [177, 236)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 0 1 1 0 1 1 1 0 0 1 1 0 0 0 1 1 0 1 1 1 1 1 1 1 0 0 1 0 1 1 0 0 1 1 0 0 1 0 0 0 1 1 0 1 1 1 1 1 1 0 0 0 1 1 1 1 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [236, 295)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 0010110100110100001111101
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [135]
+Chosen Y local interval: [135, 160)
+Chosen Y global interval: [135, 160)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  110011110000000011110111101111011110111000001110101100111011000111011110000001111110000100110110110010001001110100010101110010101111000010  |  {0010110100110100001111101}  |  00111001001111110101011101010101000000101001000100001100000110100011011000101101101110011000110111111100101100110010001101111110001111001
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  100111100000000111101111011110111111000001110101100111011000111011110000001111110000100110110110010001001110100010101110010101111000010  |  {0010110100110100001111101}  |  001110010011111101010111010101010000001010010001000010000011010001101100010110110111001100011011111110010110011010001101111110001111001
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/135
+X-right/Y-right lengths: 137/135
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 135)
+Current lengths: |X|=138, |Y|=135, deletions=3
+Delimiter length: 22
+Delimiter: 1100011101111000000111
+X delimiter local interval: [58, 80)
+X delimiter global interval: [58, 80)
+Theoretical Y local start: 56
+All exact Y local starts: [55]
+Chosen Y local interval: [55, 77)
+Chosen Y global interval: [55, 77)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1100111100000000111101111011110111101110000011101011001110  |  {1100011101111000000111}  |  1110000100110110110010001001110100010101110010101111000010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1001111000000001111011110111101111110000011101011001110  |  {1100011101111000000111}  |  1110000100110110110010001001110100010101110010101111000010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   58/55
+X-right/Y-right lengths: 58/58
+STOP rootR: |X|=137, |Y|=135, deletions=2 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=3 (local attempt 1)
+Current X global interval: [0, 58)
+Current Y global interval: [0, 55)
+Current lengths: |X|=58, |Y|=55, deletions=3
+Delimiter length: 18
+Delimiter: 011110111101111011
+X delimiter local interval: [20, 38)
+X delimiter global interval: [20, 38)
+Theoretical Y local start: 18
+All exact Y local starts: [14]
+Chosen Y local interval: [14, 32)
+Chosen Y global interval: [14, 32)
+Displacement from theoretical position: -4
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  11001111000000001111  |  {011110111101111011}  |  10000011101011001110
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  10011110000000  |  {011110111101111011}  |  11110000011101011001110
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   20/14
+X-right/Y-right lengths: 20/23
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 011110111101111011
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 355854
+========================================================================================
+Initial X length: 300
+Initial Y length: 294
+Total deletions: 6
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 1 0 1 0 1 0 0 0 1 1 1 1 1 1 0 0 0 1 0 0 0 1 0 1 0 0 0 1 0 1 1 1 0 0 1 0 0 1 1 1 1 1 0 1 1 0 1 1 0 1 0 0 0 0 0 0 1 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 60)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      1 0 1 0 0 1 0 0 1 1 0 0 1 1 0 0 1 0 1 0 1 0 0 0 1 0 0 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 0 1 1 0 1 0 0 1 1 1 0 1 0 0 1 1 0 1
+  status          D . . . D . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [60, 117)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 1 1 1 0 1 0 0 1 0 1 0 0 0 0 0 1 1 1 1 0 0 1 1 1 0 0 0 0 1 1 0 0 1 1 1 0 0 1 0 1 1 0 1 0 1 1 0 1 0 1 0 1 0 0 0 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [117, 177)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 0 0 0 1 1 0 1 1 1 0 0 0 1 1 1 1 0 1 0 0 1 0 0 0 1 0 0 0 1 1 1 1 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0 1 0 1 1 0 1 1 0 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [177, 236)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 1 0 0 0 0 0 0 1 1 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 1 1 0 1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 1 0 0 0
+  status          . . . . . . . . . . . . . D . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [236, 294)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 294)
+Current lengths: |X|=300, |Y|=294, deletions=6
+Delimiter length: 25
+Delimiter: 1100111000011001110010110
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [135]
+Chosen Y local interval: [135, 160)
+Chosen Y global interval: [135, 160)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  010101000111111000100010100010111001001111101101101000000100101001001100110010101000100010101010101010011010011101001101011101001010000011  |  {1100111000011001110010110}  |  10110101010001110100001101110001111010010001000111100001001110000010110110010110000001110001000010000101101011010000000000100010010001000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  010101000111111000100010100010111001001111101101101000000100010100100110010101000100010101010101010011010011101001101011101001010000011  |  {1100111000011001110010110}  |  10110101010001110100001101110001111010010001000111100010011100000101101100101100000011100100010000101101011010000000000100010010001000
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/135
+X-right/Y-right lengths: 137/134
+FAILED delimiter attempt 2: path=rootL, local attempt=1, X local start=58, delimiter=0010100100110011001010
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=3 (local attempt 2)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 135)
+Current lengths: |X|=138, |Y|=135, deletions=3
+Delimiter length: 22
+Delimiter: 1000100010101010101010
+X delimiter local interval: [80, 102)
+X delimiter global interval: [80, 102)
+Theoretical Y local start: 78
+All exact Y local starts: [77]
+Chosen Y local interval: [77, 99)
+Chosen Y global interval: [77, 99)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  01010100011111100010001010001011100100111110110110100000010010100100110011001010  |  {1000100010101010101010}  |  011010011101001101011101001010000011
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  01010100011111100010001010001011100100111110110110100000010001010010011001010  |  {1000100010101010101010}  |  011010011101001101011101001010000011
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   80/77
+X-right/Y-right lengths: 36/36
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootR, depth=1, delimiter attempt=4 (local attempt 1)
+Current X global interval: [163, 300)
+Current Y global interval: [160, 294)
+Current lengths: |X|=137, |Y|=134, deletions=3
+Delimiter length: 22
+Delimiter: 0111000001011011001011
+X delimiter local interval: [57, 79)
+X delimiter global interval: [220, 242)
+Theoretical Y local start: 56
+All exact Y local starts: [56]
+Chosen Y local interval: [56, 78)
+Chosen Y global interval: [216, 238)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  101101010100011101000011011100011110100100010001111000010  |  {0111000001011011001011}  |  0000001110001000010000101101011010000000000100010010001000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  10110101010001110100001101110001111010010001000111100010  |  {0111000001011011001011}  |  00000011100100010000101101011010000000000100010010001000
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   57/56
+X-right/Y-right lengths: 58/56
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLL, depth=2, delimiter attempt=5 (local attempt 1)
+Current X global interval: [0, 80)
+Current Y global interval: [0, 77)
+Current lengths: |X|=80, |Y|=77, deletions=3
+Delimiter length: 19
+Delimiter: 1100100111110110110
+X delimiter local interval: [31, 50)
+X delimiter global interval: [31, 50)
+Theoretical Y local start: 29
+All exact Y local starts: [31]
+Chosen Y local interval: [31, 50)
+Chosen Y global interval: [31, 50)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0101010001111110001000101000101  |  {1100100111110110110}  |  100000010010100100110011001010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0101010001111110001000101000101  |  {1100100111110110110}  |  100000010001010010011001010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   31/31
+X-right/Y-right lengths: 30/27
+STOP rootLR: |X|=36, |Y|=36, deletions=0 <= W=2.
+STOP rootRL: |X|=57, |Y|=56, deletions=1 <= W=2.
+STOP rootRR: |X|=58, |Y|=56, deletions=2 <= W=2.
+STOP rootLLL: |X|=31, |Y|=31, deletions=0 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 5
+Path=rootLLR, depth=3, delimiter attempt=6 (local attempt 1)
+Current X global interval: [50, 80)
+Current Y global interval: [50, 77)
+Current lengths: |X|=30, |Y|=27, deletions=3
+Delimiter length: 15
+Delimiter: 001010010011001
+X delimiter local interval: [8, 23)
+X delimiter global interval: [58, 73)
+Theoretical Y local start: 6
+All exact Y local starts: [9]
+Chosen Y local interval: [9, 24)
+Chosen Y global interval: [59, 74)
+Displacement from theoretical position: +3
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  10000001  |  {001010010011001}  |  1001010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  100000010  |  {001010010011001}  |  010
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   8/9
+X-right/Y-right lengths: 7/3
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 001010010011001
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 377014
+========================================================================================
+Initial X length: 300
+Initial Y length: 293
+Total deletions: 7
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 1 0 0 0 1 1 1 0 0 0 1 0 1 0 1 0 0 1 0 0 1 1 1 0 1 0 1 0 1 0 0 0 0 1 0 1 0 0 1 1 0 0 0 0 1 0 1 0 1 1 1 0 0 0 1 0 0 1 0
+  status          . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 59)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 0 0 1 0 0 1 1 1 1 1 0 0 0 1 1 0 0 0 0 0 1 1 1 1 0 0 1 0 0 1 0 0 1 0 1 0 1 0 0 1 0 1 1 0 0 0 0 0 0 0 1 0 0 1 0 1 0 1 1
+  status          . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . D . . . . D . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [59, 116)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 1 0 1 0 0 1 0 1 0 0 1 1 0 1 1 0 0 0 0 0 0 0 0 0 1 0 1 1 1 0 1 1 1 1 1 0 1 1 1 1 0 1 1 0 0 0 1 1 1 0 0 0 0 0 1 0 0 0 0
+  status          . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D
+  Y indices represented here: [116, 174)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 1 1 1 1 0 1 1 1 1 1 0 0 0 1 0 1 1 1 0 1 0 1 0 0 1 0 1 1 0 1 1 0 1 1 1 1 0 1 0 0 1 1 1 0 0 1 1 0 1 0 0 0 1 0 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [174, 234)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 0 1 1 0 0 1 0 0 0 1 0 0 1 1 0 1 1 0 0 1 1 1 0 1 0 0 1 1 0 1 0 0 1 0 0 0 1 1 1 1 0 1 0 0 0 0 1 1 1 1 0 1 1 0 0 1 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [234, 293)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 293)
+Current lengths: |X|=300, |Y|=293, deletions=7
+Delimiter length: 25
+Delimiter: 0000000101110111110111101
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 134
+All exact Y local starts: [133]
+Chosen Y local interval: [133, 158)
+Chosen Y global interval: [133, 158)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  010001110001010100100111010101000010100110000101011100010010000100111110001100000111100100100101010010110000000100101011110100101001101100  |  {0000000101110111110111101}  |  10001110000010000101111011111000101110101001011011011110100111001101000101110001100100010011011001110100110100100011110100001111011001001
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0100011100101010010011101010100001010011000010101110001001000010011111000110000111100100101010001011000000010010101111010001001101100  |  {0000000101110111110111101}  |  100011100000100010111101111100010111010100101101101111010011100110100010111000110010001001101100111010011100100011110100001111011001001
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/133
+X-right/Y-right lengths: 137/135
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 133)
+Current lengths: |X|=138, |Y|=133, deletions=5
+Delimiter length: 22
+Delimiter: 1000010011111000110000
+X delimiter local interval: [58, 80)
+X delimiter global interval: [58, 80)
+Theoretical Y local start: 55
+All exact Y local starts: [57]
+Chosen Y local interval: [57, 79)
+Chosen Y global interval: [57, 79)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0100011100010101001001110101010000101001100001010111000100  |  {1000010011111000110000}  |  0111100100100101010010110000000100101011110100101001101100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  010001110010101001001110101010000101001100001010111000100  |  {1000010011111000110000}  |  111100100101010001011000000010010101111010001001101100
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   58/57
+X-right/Y-right lengths: 58/54
+STOP rootR: |X|=137, |Y|=135, deletions=2 <= W=2.
+STOP rootLL: |X|=58, |Y|=57, deletions=1 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLR, depth=2, delimiter attempt=3 (local attempt 1)
+Current X global interval: [80, 138)
+Current Y global interval: [79, 133)
+Current lengths: |X|=58, |Y|=54, deletions=4
+Delimiter length: 18
+Delimiter: 101100000001001010
+X delimiter local interval: [20, 38)
+X delimiter global interval: [100, 118)
+Theoretical Y local start: 18
+All exact Y local starts: [17]
+Chosen Y local interval: [17, 35)
+Chosen Y global interval: [96, 114)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  01111001001001010100  |  {101100000001001010}  |  11110100101001101100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11110010010101000  |  {101100000001001010}  |  1111010001001101100
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   20/17
+X-right/Y-right lengths: 20/19
+FAILED delimiter attempt 4: path=rootLRL, local attempt=1, X local start=4, delimiter=1001001001010
+FAILED delimiter attempt 5: path=rootLRL, local attempt=2, X local start=0, delimiter=0111100100100
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLRL, depth=3, delimiter attempt=6 (local attempt 3)
+Current X global interval: [80, 100)
+Current Y global interval: [79, 96)
+Current lengths: |X|=20, |Y|=17, deletions=3
+Delimiter length: 13
+Delimiter: 1001001010100
+X delimiter local interval: [7, 20)
+X delimiter global interval: [87, 100)
+Theoretical Y local start: 4
+All exact Y local starts: [3]
+Chosen Y local interval: [3, 16)
+Chosen Y global interval: [82, 95)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0111100  |  {1001001010100}  |  (empty)
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  111  |  {1001001010100}  |  0
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   7/3
+X-right/Y-right lengths: 0/1
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 1001001010100
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 381766
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      1 1 0 0 1 1 0 0 1 0 1 0 0 1 0 1 0 0 1 1 1 1 0 0 0 1 1 1 1 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 1 1 1 0 1 0 1 0 1 1 0 1 0 0 0 1
+  status          . . . . . . . . . D . . . . . . . . . . D D . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . .
+  Y indices represented here: [0, 56)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      1 1 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 1 1 0 0 1 0 0 0 0 1 1 1 0 0 1 0 1 0 0 1 0 0 1 1 0 1 0 1 1 1 1 0 1 0 0 1 0 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [56, 116)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 1 0 1 1 0 0 1 1 0 0 0 0 1 1 0 1 1 0 1 1 0 1 1 1 0 1 1 0 1 1 1 1 0 0 0 0 1 0 1 0 1 1 1 0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [116, 176)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 0 0 1 0 0 1 0 0 1 1 0 1 1 1 0 1 1 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 1 1 0 0 0 0 1 0 1 0 1 0 0 1 1 1 1 0 1 0 1 1 1 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [176, 236)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 1 0 0 1 1 0 1 0 1 0 0 0 0 0 0 1 0 0 1 0 1 1 0 0 1 1 0 1 0 0 1 1 1 1 0 0 1 1 0 1 0 1 0 1 1 1 1 0 0 1 0 0 0 1 0 0 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [236, 295)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 0110111011011110000101011
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [134]
+Chosen Y local interval: [134, 159)
+Chosen Y global interval: [134, 159)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  110011001010010100111100011110000001110000001110101011010001111000100000010000101100100001110010100100110101111010010111110110011000011011  |  {0110111011011110000101011}  |  10000000001011110100100100110111011001001000000010011000010101001111010111010110011010100000010010110011010011110011010101111001000100101
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11001100110010100110001111000000111000000111011011010001111000100000010000101100100001110010100100110101111010010111110110011000011011  |  {0110111011011110000101011}  |  1000000000101111010010010011011101100100100000001001100001010100111101011101011001101010000001001011001101001111001010101111001000100101
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/134
+X-right/Y-right lengths: 137/136
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 134)
+Current lengths: |X|=138, |Y|=134, deletions=4
+Delimiter length: 22
+Delimiter: 0111100010000001000010
+X delimiter local interval: [58, 80)
+X delimiter global interval: [58, 80)
+Theoretical Y local start: 56
+All exact Y local starts: [54]
+Chosen Y local interval: [54, 76)
+Chosen Y global interval: [54, 76)
+Displacement from theoretical position: -2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  1100110010100101001111000111100000011100000011101010110100  |  {0111100010000001000010}  |  1100100001110010100100110101111010010111110110011000011011
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  110011001100101001100011110000001110000001110110110100  |  {0111100010000001000010}  |  1100100001110010100100110101111010010111110110011000011011
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   58/54
+X-right/Y-right lengths: 58/58
+STOP rootR: |X|=137, |Y|=136, deletions=1 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLL, depth=2, delimiter attempt=3 (local attempt 1)
+Current X global interval: [0, 58)
+Current Y global interval: [0, 54)
+Current lengths: |X|=58, |Y|=54, deletions=4
+Delimiter length: 18
+Delimiter: 110001111000000111
+X delimiter local interval: [20, 38)
+X delimiter global interval: [20, 38)
+Theoretical Y local start: 18
+All exact Y local starts: [17]
+Chosen Y local interval: [17, 35)
+Chosen Y global interval: [17, 35)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  11001100101001010011  |  {110001111000000111}  |  00000011101010110100
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11001100110010100  |  {110001111000000111}  |  0000001110110110100
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   20/17
+X-right/Y-right lengths: 20/19
+STOP rootLR: |X|=58, |Y|=58, deletions=0 <= W=2.
+FAILED delimiter attempt 4: path=rootLLL, local attempt=1, X local start=4, delimiter=1100101001010
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLLL, depth=3, delimiter attempt=5 (local attempt 2)
+Current X global interval: [0, 20)
+Current Y global interval: [0, 17)
+Current lengths: |X|=20, |Y|=17, deletions=3
+Delimiter length: 13
+Delimiter: 1100110010100
+X delimiter local interval: [0, 13)
+X delimiter global interval: [0, 13)
+Theoretical Y local start: 0
+All exact Y local starts: [4]
+Chosen Y local interval: [4, 17)
+Chosen Y global interval: [4, 17)
+Displacement from theoretical position: +4
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  (empty)  |  {1100110010100}  |  1010011
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1100  |  {1100110010100}  |  (empty)
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   0/4
+X-right/Y-right lengths: 7/0
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 1100110010100
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 483906
+========================================================================================
+Initial X length: 300
+Initial Y length: 294
+Total deletions: 6
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 0 0 0 1 0 1 0 0 0 0 0 0 1 1 0 1 0 1 0 1 1 0 0 0 1 1 1 1 0 1 0 0 1 1 1 0 0 0 0 0 1 0 1 1 0 1 1 1 0 1 1 0 1 0 0 1 1 1 1
+  status          . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 59)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      1 0 0 1 1 0 1 1 1 1 1 0 0 0 0 1 0 0 0 1 1 0 1 1 1 1 0 1 0 0 0 0 0 1 0 0 1 1 0 0 1 1 0 0 0 1 0 1 0 0 1 0 1 0 0 1 1 1 1 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [59, 118)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      0 1 1 1 1 0 0 1 1 0 0 0 1 0 1 1 0 1 1 1 1 0 1 1 1 0 1 0 1 1 1 1 1 0 1 0 1 1 1 0 0 0 0 1 1 0 0 1 0 1 1 0 1 0 0 1 0 1 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [118, 178)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      0 0 0 1 1 1 1 0 1 0 0 0 1 0 1 0 0 0 0 1 0 0 1 0 1 1 0 1 0 0 1 0 0 1 1 1 1 0 0 0 1 0 1 1 0 1 0 1 1 0 1 1 0 1 0 1 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [178, 237)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      1 0 1 1 0 0 1 1 0 0 1 0 1 1 0 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 0 1 1 1 1 0 1 0 1 1 0 1 1 0 1 0 1 1 1 1 0 0 0 1 1 1 0 0 0 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . D . . . . . . . . . . . D . . . . D . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [237, 294)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 294)
+Current lengths: |X|=300, |Y|=294, deletions=6
+Delimiter length: 25
+Delimiter: 1110111010111110101110000
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [136]
+Chosen Y local interval: [136, 161)
+Chosen Y global interval: [136, 161)
+Displacement from theoretical position: +1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  000010100000011010101100011110100111000001011011101101001111100110111110000100011011110100000100110011000101001010011111011110011000101101  |  {1110111010111110101110000}  |  11001011010010100000111101000101000010010110100100111100010110101101101010001101100110010110111111111011111011110101101101011110001110000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0000101000001101010110001111010011100000101101110110100111110011011111000010001101110100000100110011000101001010011111011110011000101101  |  {1110111010111110101110000}  |  1100101101001010000011110100010100001010110100100111100010110101101101010001101100110010110111111110111110111110111101011110001110000
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/136
+X-right/Y-right lengths: 137/133
+STOP rootL: |X|=138, |Y|=136, deletions=2 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootR, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [163, 300)
+Current Y global interval: [161, 294)
+Current lengths: |X|=137, |Y|=133, deletions=4
+Delimiter length: 22
+Delimiter: 1011010110110101000110
+X delimiter local interval: [57, 79)
+X delimiter global interval: [220, 242)
+Theoretical Y local start: 55
+All exact Y local starts: [56]
+Chosen Y local interval: [56, 78)
+Chosen Y global interval: [217, 239)
+Displacement from theoretical position: +1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  110010110100101000001111010001010000100101101001001111000  |  {1011010110110101000110}  |  1100110010110111111111011111011110101101101011110001110000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  11001011010010100000111101000101000010101101001001111000  |  {1011010110110101000110}  |  1100110010110111111110111110111110111101011110001110000
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   57/56
+X-right/Y-right lengths: 58/55
+STOP rootRL: |X|=57, |Y|=56, deletions=1 <= W=2.
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootRR, depth=2, delimiter attempt=3 (local attempt 1)
+Current X global interval: [242, 300)
+Current Y global interval: [239, 294)
+Current lengths: |X|=58, |Y|=55, deletions=3
+Delimiter length: 18
+Delimiter: 110111110111101011
+X delimiter local interval: [20, 38)
+X delimiter global interval: [262, 280)
+Theoretical Y local start: 18
+All exact Y local starts: [25]
+Chosen Y local interval: [25, 43)
+Chosen Y global interval: [264, 282)
+Displacement from theoretical position: +7
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  11001100101101111111  |  {110111110111101011}  |  01101011110001110000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1100110010110111111110111  |  {110111110111101011}  |  110001110000
+
+Left subsequence check:  False
+Right subsequence check: True
+X-left/Y-left lengths:   20/25
+X-right/Y-right lengths: 20/12
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 110111110111101011
+Failing side(s): left
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
+
+========================================================================================
+MISMATCH CASE 484548
+========================================================================================
+Initial X length: 300
+Initial Y length: 295
+Total deletions: 5
+
+One valid leftmost X-to-Y alignment:
+  D below means that this X position is deleted in this alignment.
+  The index row shows each global X index modulo 10.
+  Because repeated bits can cause ambiguity, this may not be the
+  original random deletion mask used to generate the case.
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[000:060]      0 0 1 1 0 1 1 1 1 0 0 1 1 0 1 0 1 0 1 0 0 1 0 1 0 0 1 1 0 1 1 1 0 1 0 0 0 1 1 0 0 0 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [0, 60)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[060:120]      0 1 1 1 0 0 0 0 1 1 0 0 0 1 1 0 1 0 1 0 0 1 1 0 1 0 0 1 0 0 0 1 1 1 0 0 1 0 0 1 1 0 1 0 1 1 0 1 1 1 1 1 1 1 1 1 1 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . D . . . . D . . . . . . . . . . D . .
+  Y indices represented here: [60, 117)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[120:180]      1 1 0 0 0 1 0 1 1 1 0 0 1 0 0 0 0 0 1 1 1 1 1 1 1 0 1 0 0 0 1 1 0 1 1 0 1 0 1 0 1 0 1 1 1 0 1 1 1 0 1 0 1 0 0 0 0 0 1 0
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [117, 177)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[180:240]      1 1 1 0 1 1 0 0 0 0 0 0 0 1 1 0 1 1 1 0 1 1 0 0 0 1 1 1 0 0 1 1 1 0 0 0 0 0 1 0 0 1 0 0 0 1 0 1 1 1 1 0 0 1 1 1 1 1 0 1
+  status          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [177, 237)
+  index mod 10    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+  X[240:300]      0 1 1 0 0 1 0 1 0 0 0 1 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0 0 1 1 0 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 0 1 0
+  status          D . . . . . . . . . . . . . . . . D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Y indices represented here: [237, 295)
+
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 1
+Path=root, depth=0, delimiter attempt=1 (local attempt 1)
+Current X global interval: [0, 300)
+Current Y global interval: [0, 295)
+Current lengths: |X|=300, |Y|=295, deletions=5
+Delimiter length: 25
+Delimiter: 1111111010001101101010101
+X delimiter local interval: [138, 163)
+X delimiter global interval: [138, 163)
+Theoretical Y local start: 135
+All exact Y local starts: [135]
+Chosen Y local interval: [135, 160)
+Chosen Y global interval: [135, 160)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  001101111001101010100101001101110100011000001100010100000001011100001100011010100110100100011100100110101101111111111101110001011100100000  |  {1111111010001101101010101}  |  11011101010000010111011000000011011101100011100111000001001000101111001111101011001010001111101011110010011000011101000000000000010111010
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  001101111001101010100101001101110100011000001100010100000001011100001100011010100110100100011100100111011111111111101110001011100100000  |  {1111111010001101101010101}  |  110111010100000101110110000000110111011000111001110000010010001011110011111011100101000111110011110010011000011101000000000000010111010
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   138/135
+X-right/Y-right lengths: 137/135
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 2
+Path=rootL, depth=1, delimiter attempt=2 (local attempt 1)
+Current X global interval: [0, 138)
+Current Y global interval: [0, 135)
+Current lengths: |X|=138, |Y|=135, deletions=3
+Delimiter length: 22
+Delimiter: 0101110000110001101010
+X delimiter local interval: [58, 80)
+X delimiter global interval: [58, 80)
+Theoretical Y local start: 56
+All exact Y local starts: [58]
+Chosen Y local interval: [58, 80)
+Chosen Y global interval: [58, 80)
+Displacement from theoretical position: +2
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  0011011110011010101001010011011101000110000011000101000000  |  {0101110000110001101010}  |  0110100100011100100110101101111111111101110001011100100000
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  0011011110011010101001010011011101000110000011000101000000  |  {0101110000110001101010}  |  0110100100011100100111011111111111101110001011100100000
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   58/58
+X-right/Y-right lengths: 58/55
+STOP rootR: |X|=137, |Y|=135, deletions=2 <= W=2.
+STOP rootLL: |X|=58, |Y|=58, deletions=0 <= W=2.
+FAILED delimiter attempt 3: path=rootLR, local attempt=1, X local start=20, delimiter=101011011111111111
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 3
+Path=rootLR, depth=2, delimiter attempt=4 (local attempt 2)
+Current X global interval: [80, 138)
+Current Y global interval: [80, 135)
+Current lengths: |X|=58, |Y|=55, deletions=3
+Delimiter length: 18
+Delimiter: 011100010111001000
+X delimiter local interval: [38, 56)
+X delimiter global interval: [118, 136)
+Theoretical Y local start: 36
+All exact Y local starts: [35]
+Chosen Y local interval: [35, 53)
+Chosen Y global interval: [115, 133)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  01101001000111001001101011011111111111  |  {011100010111001000}  |  00
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  01101001000111001001110111111111111  |  {011100010111001000}  |  00
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   38/35
+X-right/Y-right lengths: 2/2
+FAILED delimiter attempt 5: path=rootLRL, local attempt=1, X local start=11, delimiter=1110010011010110
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 4
+Path=rootLRL, depth=3, delimiter attempt=6 (local attempt 2)
+Current X global interval: [80, 118)
+Current Y global interval: [80, 115)
+Current lengths: |X|=38, |Y|=35, deletions=3
+Delimiter length: 16
+Delimiter: 0110100100011100
+X delimiter local interval: [0, 16)
+X delimiter global interval: [80, 96)
+Theoretical Y local start: 0
+All exact Y local starts: [0]
+Chosen Y local interval: [0, 16)
+Chosen Y global interval: [80, 96)
+Displacement from theoretical position: +0
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  (empty)  |  {0110100100011100}  |  1001101011011111111111
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  (empty)  |  {0110100100011100}  |  1001110111111111111
+
+Left subsequence check:  True
+Right subsequence check: True
+X-left/Y-left lengths:   0/0
+X-right/Y-right lengths: 22/19
+STOP rootLRR: |X|=2, |Y|=2, deletions=0 <= W=2.
+STOP rootLRLL: |X|=0, |Y|=0, deletions=0 <= W=2.
+FAILED delimiter attempt 7: path=rootLRLR, local attempt=1, X local start=4, delimiter=10101101111111
+FAILED delimiter attempt 8: path=rootLRLR, local attempt=2, X local start=0, delimiter=10011010110111
+
+----------------------------------------------------------------------------------------
+ACCEPTED SPLIT 5
+Path=rootLRLR, depth=4, delimiter attempt=9 (local attempt 3)
+Current X global interval: [96, 118)
+Current Y global interval: [96, 115)
+Current lengths: |X|=22, |Y|=19, deletions=3
+Delimiter length: 14
+Delimiter: 11011111111111
+X delimiter local interval: [8, 22)
+X delimiter global interval: [104, 118)
+Theoretical Y local start: 5
+All exact Y local starts: [4]
+Chosen Y local interval: [4, 18)
+Chosen Y global interval: [100, 114)
+Displacement from theoretical position: -1
+
+Current X shown as LEFT | {DELIMITER} | RIGHT:
+  10011010  |  {11011111111111}  |  (empty)
+Current Y shown as LEFT | {MATCHED COPY} | RIGHT:
+  1001  |  {11011111111111}  |  1
+
+Left subsequence check:  True
+Right subsequence check: False
+X-left/Y-left lengths:   8/4
+X-right/Y-right lengths: 0/1
+
+*** FIRST DELIMITER MISMATCH OCCURS HERE ***
+Incorrect delimiter: 11011111111111
+Failing side(s): right
+Student task: use these intervals to annotate the original
+X and Y arrays and explain why the selected copy gives an
+invalid division.
