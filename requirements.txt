@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+reedsolo
+cvxpy
+# Legacy solver-dependent experiments also require MOSEK and a valid license.
